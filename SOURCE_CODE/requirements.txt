@@ -1,0 +1,8 @@
+selenium>=4.20
+pytest>=8
+pytest-html>=4
+pytest-xdist
+pytest-rerunfailures
+python-docx
+python-pptx
+openpyxl

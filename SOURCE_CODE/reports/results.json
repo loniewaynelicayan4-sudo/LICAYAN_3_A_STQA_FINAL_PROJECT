@@ -1,0 +1,415 @@
+{
+  "executed_at": "December 17, 2026 09:23 AM",
+  "url": "https://www.saucedemo.com/",
+  "browser": "chrome 159.0.8154.108",
+  "os": "Windows 11",
+  "python": "3.15.3",
+  "results": {
+    "TC-LOGIN-001": {
+      "status": "PASS",
+      "duration": 4.48,
+      "actual": "Redirected to inventory.html; title 'Products' shown",
+      "error": "",
+      "screenshot": "PASS_TC-LOGIN-001_main_20261217_092156_165010.png"
+    },
+    "TC-LOGIN-002": {
+      "status": "PASS",
+      "duration": 5.57,
+      "actual": "Error shown: Epic sadface: Username and password do not match any user in this service",
+      "error": "",
+      "screenshot": "PASS_TC-LOGIN-002_main_20261217_092202_168612.png"
+    },
+    "TC-LOGIN-003": {
+      "status": "PASS",
+      "duration": 4.29,
+      "actual": "Error shown: Epic sadface: Username and password do not match any user in this service",
+      "error": "",
+      "screenshot": "PASS_TC-LOGIN-003_main_20261217_092206_623528.png"
+    },
+    "TC-LOGIN-004": {
+      "status": "PASS",
+      "duration": 4.47,
+      "actual": "Error shown: Epic sadface: Username is required",
+      "error": "",
+      "screenshot": "PASS_TC-LOGIN-004_main_20261217_092211_334748.png"
+    },
+    "TC-LOGIN-005": {
+      "status": "PASS",
+      "duration": 4.67,
+      "actual": "Error shown: Epic sadface: Password is required",
+      "error": "",
+      "screenshot": "PASS_TC-LOGIN-005_main_20261217_092216_257152.png"
+    },
+    "TC-LOGIN-006": {
+      "status": "PASS",
+      "duration": 4.74,
+      "actual": "Error shown: Epic sadface: Sorry, this user has been locked out.",
+      "error": "",
+      "screenshot": "PASS_TC-LOGIN-006_main_20261217_092221_254082.png"
+    },
+    "TC-LOGIN-007": {
+      "status": "PASS",
+      "duration": 4.52,
+      "actual": "Error shown: Epic sadface: Username is required",
+      "error": "",
+      "screenshot": "PASS_TC-LOGIN-007_main_20261217_092226_026972.png"
+    },
+    "TC-LOGIN-008": {
+      "status": "PASS",
+      "duration": 4.39,
+      "actual": "Error shown: Epic sadface: Username and password do not match any user in this service",
+      "error": "",
+      "screenshot": "PASS_TC-LOGIN-008_main_20261217_092230_663411.png"
+    },
+    "TC-LOGIN-009": {
+      "status": "PASS",
+      "duration": 6.32,
+      "actual": "Error shown: Epic sadface: Username and password do not match any user in this service",
+      "error": "",
+      "screenshot": "PASS_TC-LOGIN-009_main_20261217_092237_200936.png"
+    },
+    "TC-LOGIN-010": {
+      "status": "PASS",
+      "duration": 4.94,
+      "actual": "Error elements after clicking X: 0",
+      "error": "",
+      "screenshot": "PASS_TC-LOGIN-010_main_20261217_092242_366656.png"
+    },
+    "TC-LOGIN-011": {
+      "status": "FAIL",
+      "duration": 9.43,
+      "actual": "Inventory usable after 5.18 s (limit 3.0 s)",
+      "error": "AssertionError: Login took 5.18 s\nassert 5.177678499996546 <= 3.0\n +  where 3.0 = config.PERFORMANCE_LIMIT",
+      "screenshot": "FAIL_TC-LOGIN-011_main_20261217_092251_909683.png"
+    },
+    "TC-LOGIN-012": {
+      "status": "PASS",
+      "duration": 4.2,
+      "actual": "Logo, username, password and Login button visible after refresh",
+      "error": "",
+      "screenshot": "PASS_TC-LOGIN-012_main_20261217_092256_497610.png"
+    },
+    "TC-PROD-001": {
+      "status": "PASS",
+      "duration": 4.94,
+      "actual": "Inventory page with title 'Products' stayed loaded after refresh",
+      "error": "",
+      "screenshot": "PASS_TC-PROD-001_main_20261217_092035_027865.png"
+    },
+    "TC-PROD-002": {
+      "status": "PASS",
+      "duration": 4.62,
+      "actual": "6 products displayed",
+      "error": "",
+      "screenshot": "PASS_TC-PROD-002_main_20261217_092040_038018.png"
+    },
+    "TC-PROD-003": {
+      "status": "PASS",
+      "duration": 4.51,
+      "actual": "Names shown: Sauce Labs Backpack, Sauce Labs Bike Light, Sauce Labs Bolt T-Shirt, Sauce Labs Fleece Jacket, Sauce Labs Onesie, Test.allTheThings() T-Shirt (Red)",
+      "error": "",
+      "screenshot": "PASS_TC-PROD-003_main_20261217_092044_840655.png"
+    },
+    "TC-PROD-004": {
+      "status": "PASS",
+      "duration": 4.6,
+      "actual": "Prices: Sauce Labs Backpack $29.99, Sauce Labs Bike Light $9.99, Sauce Labs Bolt T-Shirt $15.99, Sauce Labs Fleece Jacket $49.99, Sauce Labs Onesie $7.99, Test.allTheThings() T-Shirt (Red) $15.99",
+      "error": "",
+      "screenshot": "PASS_TC-PROD-004_main_20261217_092049_712771.png"
+    },
+    "TC-PROD-005": {
+      "status": "PASS",
+      "duration": 4.43,
+      "actual": "Cart badge: 1",
+      "error": "",
+      "screenshot": "PASS_TC-PROD-005_main_20261217_092054_550266.png"
+    },
+    "TC-PROD-006": {
+      "status": "PASS",
+      "duration": 5.17,
+      "actual": "Cart badge: 6",
+      "error": "",
+      "screenshot": "PASS_TC-PROD-006_main_20261217_092100_058478.png"
+    },
+    "TC-PROD-007": {
+      "status": "PASS",
+      "duration": 4.5,
+      "actual": "Cart badge after removal: 1",
+      "error": "",
+      "screenshot": "PASS_TC-PROD-007_main_20261217_092104_969625.png"
+    },
+    "TC-PROD-008": {
+      "status": "PASS",
+      "duration": 4.68,
+      "actual": "Order shown: Sauce Labs Backpack, Sauce Labs Bike Light, Sauce Labs Bolt T-Shirt, Sauce Labs Fleece Jacket, Sauce Labs Onesie, Test.allTheThings() T-Shirt (Red)",
+      "error": "",
+      "screenshot": "PASS_TC-PROD-008_main_20261217_092109_861268.png"
+    },
+    "TC-PROD-009": {
+      "status": "PASS",
+      "duration": 4.65,
+      "actual": "Order shown: Test.allTheThings() T-Shirt (Red), Sauce Labs Onesie, Sauce Labs Fleece Jacket, Sauce Labs Bolt T-Shirt, Sauce Labs Bike Light, Sauce Labs Backpack",
+      "error": "",
+      "screenshot": "PASS_TC-PROD-009_main_20261217_092114_969692.png"
+    },
+    "TC-PROD-010": {
+      "status": "PASS",
+      "duration": 4.86,
+      "actual": "Order shown: 7.99, 9.99, 15.99, 15.99, 29.99, 49.99",
+      "error": "",
+      "screenshot": "PASS_TC-PROD-010_main_20261217_092120_216262.png"
+    },
+    "TC-PROD-011": {
+      "status": "PASS",
+      "duration": 4.65,
+      "actual": "Order shown: 49.99, 29.99, 15.99, 15.99, 9.99, 7.99",
+      "error": "",
+      "screenshot": "PASS_TC-PROD-011_main_20261217_092125_080370.png"
+    },
+    "TC-PROD-012": {
+      "status": "PASS",
+      "duration": 4.56,
+      "actual": "6 non-empty descriptions",
+      "error": "",
+      "screenshot": "PASS_TC-PROD-012_main_20261217_092129_984194.png"
+    },
+    "TC-PROD-013": {
+      "status": "FAIL",
+      "duration": 5.07,
+      "actual": "1 distinct image file(s) used for 6 products",
+      "error": "AssertionError: Products share the same (broken) image\nassert 1 == 6",
+      "screenshot": "FAIL_TC-PROD-013_main_20261217_092135_433369.png"
+    },
+    "TC-PROD-014": {
+      "status": "FAIL",
+      "duration": 4.81,
+      "actual": "6 of 6 prices differ from the catalog",
+      "error": "AssertionError: Incorrect prices: ['Sauce Labs Backpack', 'Sauce Labs Bike Light', 'Sauce Labs Bolt T-Shirt', 'Sauce Labs Fleece Jacket', 'Sauce Labs Onesie', 'Test.allTheThings() T-Shirt (Red)']\nassert not ['Sauce Labs Backpack', 'Sauce Labs Bike Light', 'Sauce Labs Bolt T-Shirt', 'Sauce Labs Fleec",
+      "screenshot": "FAIL_TC-PROD-014_main_20261217_092140_529113.png"
+    },
+    "TC-PROD-015": {
+      "status": "FAIL",
+      "duration": 5.0,
+      "actual": "Alert: Sorting is broken! This error has been reported to Backtrace.",
+      "error": "AssertionError: Error alert appeared: Sorting is broken! This error has been reported to Backtrace.\nassert not 'Sorting is broken! This error has been reported to Backtrace.'",
+      "screenshot": "FAIL_TC-PROD-015_main_20261217_092145_940602.png"
+    },
+    "TC-PROD-016": {
+      "status": "FAIL",
+      "duration": 4.97,
+      "actual": "Cart badge after 6 clicks: 3",
+      "error": "AssertionError: Only 3 of 6 products were added\nassert 3 == 6\n +  where 3 = badge_count()\n +    where badge_count = <pages.inventory_page.InventoryPage object at 0x000002214D8DFBF0>.badge_count",
+      "screenshot": "FAIL_TC-PROD-016_main_20261217_092151_271646.png"
+    },
+    "TC-CART-001": {
+      "status": "PASS",
+      "duration": 18.16,
+      "actual": "cart.html opened with Checkout button",
+      "error": "",
+      "screenshot": "PASS_TC-CART-001_main_20261217_091827_362966.png"
+    },
+    "TC-CART-002": {
+      "status": "PASS",
+      "duration": 4.87,
+      "actual": "Items: ['Sauce Labs Backpack']; quantities: ['1']",
+      "error": "",
+      "screenshot": "PASS_TC-CART-002_main_20261217_091832_516769.png"
+    },
+    "TC-CART-003": {
+      "status": "PASS",
+      "duration": 4.64,
+      "actual": "Price shown: $29.99",
+      "error": "",
+      "screenshot": "PASS_TC-CART-003_main_20261217_091837_346209.png"
+    },
+    "TC-CART-004": {
+      "status": "PASS",
+      "duration": 4.77,
+      "actual": "Items left: ['Sauce Labs Bike Light']",
+      "error": "",
+      "screenshot": "PASS_TC-CART-004_main_20261217_091842_312074.png"
+    },
+    "TC-CART-005": {
+      "status": "PASS",
+      "duration": 5.41,
+      "actual": "Items: 0; badge: 0",
+      "error": "",
+      "screenshot": "PASS_TC-CART-005_main_20261217_091847_895131.png"
+    },
+    "TC-CART-006": {
+      "status": "PASS",
+      "duration": 4.93,
+      "actual": "Returned to inventory.html",
+      "error": "",
+      "screenshot": "PASS_TC-CART-006_main_20261217_091853_143773.png"
+    },
+    "TC-CART-007": {
+      "status": "PASS",
+      "duration": 4.6,
+      "actual": "checkout-step-one.html opened with the information form",
+      "error": "",
+      "screenshot": "PASS_TC-CART-007_main_20261217_091858_072358.png"
+    },
+    "TC-CART-008": {
+      "status": "PASS",
+      "duration": 5.77,
+      "actual": "Items after refresh and Back: ['Sauce Labs Backpack']",
+      "error": "",
+      "screenshot": "PASS_TC-CART-008_main_20261217_091904_047645.png"
+    },
+    "TC-CHK-001": {
+      "status": "PASS",
+      "duration": 4.9,
+      "actual": "Proceeded to checkout-step-two.html",
+      "error": "",
+      "screenshot": "PASS_TC-CHK-001_main_20261217_091909_250893.png"
+    },
+    "TC-CHK-002": {
+      "status": "PASS",
+      "duration": 5.25,
+      "actual": "Error shown: Error: First Name is required",
+      "error": "",
+      "screenshot": "PASS_TC-CHK-002_main_20261217_091914_785905.png"
+    },
+    "TC-CHK-003": {
+      "status": "PASS",
+      "duration": 5.12,
+      "actual": "Error shown: Error: Last Name is required",
+      "error": "",
+      "screenshot": "PASS_TC-CHK-003_main_20261217_091920_152607.png"
+    },
+    "TC-CHK-004": {
+      "status": "PASS",
+      "duration": 4.89,
+      "actual": "Error shown: Error: Postal Code is required",
+      "error": "",
+      "screenshot": "PASS_TC-CHK-004_main_20261217_091925_230211.png"
+    },
+    "TC-CHK-005": {
+      "status": "PASS",
+      "duration": 4.84,
+      "actual": "Error shown: Error: First Name is required",
+      "error": "",
+      "screenshot": "PASS_TC-CHK-005_main_20261217_091930_305952.png"
+    },
+    "TC-CHK-006": {
+      "status": "PASS",
+      "duration": 5.13,
+      "actual": "10-digit numeric postal code accepted",
+      "error": "",
+      "screenshot": "PASS_TC-CHK-006_main_20261217_091935_661647.png"
+    },
+    "TC-CHK-007": {
+      "status": "PASS",
+      "duration": 4.78,
+      "actual": "Returned to cart with ['Sauce Labs Backpack']",
+      "error": "",
+      "screenshot": "PASS_TC-CHK-007_main_20261217_091940_637588.png"
+    },
+    "TC-CHK-008": {
+      "status": "FAIL",
+      "duration": 4.95,
+      "actual": "Blank spaces were accepted; overview page opened",
+      "error": "AssertionError: Whitespace-only information was accepted\nassert not True",
+      "screenshot": "FAIL_TC-CHK-008_main_20261217_091945_909687.png"
+    },
+    "TC-CHK-009": {
+      "status": "FAIL",
+      "duration": 4.87,
+      "actual": "First Name field: 'z'; Last Name field: ''",
+      "error": "AssertionError: Typing a last name changes the first name\nassert ('z', '') == ('Juan', 'Dela Cruz')\n  \n  At index 0 diff: \u001b[0m\u001b[33m'\u001b[39;49;00m\u001b[33mz\u001b[39;49;00m\u001b[33m'\u001b[39;49;00m\u001b[90m\u001b[39;49;00m != \u001b[0m\u001b[33m'\u001b[39;49;00m\u001b[33mJuan\u001b[39;49;00m\u001b[33m'\u001b[39;49;00m\u001b[90m\u001b[39;49;00m\n  \n  Full diff: (-: missing ",
+      "screenshot": "FAIL_TC-CHK-009_main_20261217_091951_110976.png"
+    },
+    "TC-OVR-001": {
+      "status": "PASS",
+      "duration": 5.8,
+      "actual": "Items listed: ['Sauce Labs Backpack', 'Sauce Labs Bike Light']",
+      "error": "",
+      "screenshot": "PASS_TC-OVR-001_main_20261217_091957_102713.png"
+    },
+    "TC-OVR-002": {
+      "status": "PASS",
+      "duration": 5.17,
+      "actual": "Item total: $39.98",
+      "error": "",
+      "screenshot": "PASS_TC-OVR-002_main_20261217_092002_450420.png"
+    },
+    "TC-OVR-003": {
+      "status": "PASS",
+      "duration": 5.02,
+      "actual": "Tax: $3.20",
+      "error": "",
+      "screenshot": "PASS_TC-OVR-003_main_20261217_092007_771456.png"
+    },
+    "TC-OVR-004": {
+      "status": "PASS",
+      "duration": 5.22,
+      "actual": "39.98 + 3.20 = 43.18",
+      "error": "",
+      "screenshot": "PASS_TC-OVR-004_main_20261217_092013_273017.png"
+    },
+    "TC-OVR-005": {
+      "status": "PASS",
+      "duration": 6.06,
+      "actual": "Returned to inventory.html",
+      "error": "",
+      "screenshot": "PASS_TC-OVR-005_main_20261217_092019_550272.png"
+    },
+    "TC-OVR-006": {
+      "status": "PASS",
+      "duration": 5.06,
+      "actual": "checkout-complete.html opened",
+      "error": "",
+      "screenshot": "PASS_TC-OVR-006_main_20261217_092024_945813.png"
+    },
+    "TC-OVR-007": {
+      "status": "FAIL",
+      "duration": 4.63,
+      "actual": "Checkout page opened with an empty cart",
+      "error": "AssertionError: Checkout is allowed with an empty cart\nassert not True",
+      "screenshot": "FAIL_TC-OVR-007_main_20261217_092029_774868.png"
+    },
+    "TC-ORD-001": {
+      "status": "PASS",
+      "duration": 5.59,
+      "actual": "Confirmation page shown; cart badge cleared",
+      "error": "",
+      "screenshot": "PASS_TC-ORD-001_main_20261217_092319_051759.png"
+    },
+    "TC-ORD-002": {
+      "status": "PASS",
+      "duration": 5.77,
+      "actual": "Message: Thank you for your order!",
+      "error": "",
+      "screenshot": "PASS_TC-ORD-002_main_20261217_092325_022249.png"
+    },
+    "TC-ORD-003": {
+      "status": "PASS",
+      "duration": 5.47,
+      "actual": "Returned to inventory; cart badge: 0",
+      "error": "",
+      "screenshot": "PASS_TC-ORD-003_main_20261217_092330_648034.png"
+    },
+    "TC-ORD-004": {
+      "status": "PASS",
+      "duration": 5.16,
+      "actual": "Returned to the login page",
+      "error": "",
+      "screenshot": "PASS_TC-ORD-004_main_20261217_092301_979768.png"
+    },
+    "TC-ORD-005": {
+      "status": "PASS",
+      "duration": 5.56,
+      "actual": "Redirected to login: Epic sadface: You can only access '/inventory.html' when you are logged in.",
+      "error": "",
+      "screenshot": "PASS_TC-ORD-005_main_20261217_092307_703446.png"
+    },
+    "TC-ORD-006": {
+      "status": "PASS",
+      "duration": 5.28,
+      "actual": "Back button did not reveal the inventory",
+      "error": "",
+      "screenshot": "PASS_TC-ORD-006_main_20261217_092313_219732.png"
+    }
+  }
+}
