@@ -4,7 +4,7 @@
 
 Student: Lonie Wayne G. Licayan | Instructor: Mr. Joie Velasco
 
-GitHub repository: PASTE_YOUR_LINK_HERE
+GitHub repository: https://github.com/loniewaynelicayan4-sudo/LICAYAN_3_A_STQA_FINAL_PROJECT
 
 | Folder | Contents |
 |---|---|
